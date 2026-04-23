@@ -1,0 +1,5 @@
+﻿[
+  { "id": "phone_pixel_9", "name": "Pixel 9 Pro", "category": "Phones", "description": "Flagship Android phone with a bright OLED display and powerful AI camera tools.", "imageUrl": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=900", "price": 999.0, "stock": 20 },
+  { "id": "laptop_zenbook_14", "name": "ZenBook 14 OLED", "category": "Laptops", "description": "Thin productivity laptop with OLED display, all-day battery, and fast SSD storage.", "imageUrl": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=900", "price": 1299.0, "stock": 12 },
+  { "id": "buds_noise_free", "name": "NoiseFree Buds", "category": "Accessories", "description": "Wireless earbuds with active noise cancellation and compact charging case.", "imageUrl": "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?w=900", "price": 149.0, "stock": 45 }
+]
